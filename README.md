@@ -25,6 +25,8 @@ key needed. Then read:
 - `out/brief-<today>.md` — the deadline brief
 - `traces/run-<id>.jsonl` — the full audit trace of the run
 
+Demo video (2:24, one real unattended run): https://www.youtube.com/watch?v=aCpjIdVoH40
+
 Live mode fetches the pages in `sources.yaml`:
 
 ```bash
