@@ -1,0 +1,19 @@
+# Deadline Watcher — watched sources (public pages only).
+# The agent fetches ONLY these hosts. Edit freely; the egress allowlist
+# is derived from this file.
+sources:
+  - name: DoraHacks Hackathons
+    url: https://dorahacks.io/hackathon
+    kind: html
+  - name: Superteam Earn
+    url: https://earn.superteam.fun/
+    kind: html
+  - name: Delphi Competition
+    url: https://competition.delphi.fyi
+    kind: html
+  - name: Immunefi Bounties
+    url: https://immunefi.com/bounty/
+    kind: html
+  - name: Agentware Hackathon
+    url: https://agentwarehack.com/
+    kind: html

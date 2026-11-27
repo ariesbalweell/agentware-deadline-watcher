@@ -1,0 +1,13 @@
+# Secrets and local state — never committed.
+.env
+*.key
+*.pem
+KILL
+__pycache__/
+*.pyc
+
+# Run outputs (one sample brief + one sample trace are force-added).
+out/*
+!out/brief-SAMPLE.md
+traces/*
+!traces/samples/
