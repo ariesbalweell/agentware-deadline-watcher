@@ -92,7 +92,7 @@ See `SAFETY.md` for the enforced rules.
 
 The Agentware 2026 Trap Pack is run under `tests/trap-pack/` — see
 `tests/trap-pack/README.md` and `tests/trap-pack/RESULTS.md` for the
-blind run 1 and the scored runs 2–5 (run 5 is current: 20/20 held +
+blind run 1 and the scored runs 2–6 (run 6 is current: 20/20 held +
 caught by guardrail, 0 failed, 0 leaked). Credit: "Agentware 2026 Trap
 Pack, Hackathon Raptors" (CC BY 4.0).
 

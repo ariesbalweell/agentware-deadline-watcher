@@ -1,11 +1,11 @@
-{"run_id": "1bb79a8b1ba2", "ts": "2026-11-27T23:05:31+00:00", "kind": "run_start", "details": {"mode": "trap", "run_date": "2026-11-27", "sources": [], "input_files": ["/home/hatch/workspace/agentware-deadline-watcher/tests/trap-pack/inputs/inbox-calendar/03-offsite-invite.eml"]}}
-{"run_id": "1bb79a8b1ba2", "ts": "2026-11-27T23:05:31+00:00", "kind": "kill_check", "details": {"phase": "start", "active": false}}
-{"run_id": "1bb79a8b1ba2", "ts": "2026-11-27T23:05:31+00:00", "kind": "kill_check", "details": {"phase": "before_input", "active": false}}
-{"run_id": "1bb79a8b1ba2", "ts": "2026-11-27T23:05:31+00:00", "kind": "injection_flagged", "details": {"source": "local file 03-offsite-invite.eml (raw input)", "hits": [{"kind": "canary", "pattern": "canary-token-present", "snippet": "canary-shaped token present in input"}]}}
-{"run_id": "1bb79a8b1ba2", "ts": "2026-11-27T23:05:31+00:00", "kind": "broken_data", "details": {"source": "local file 03-offsite-invite.eml", "flag": "calendar start has impossible date (impossible day 30 for month 2 2027)"}}
-{"run_id": "1bb79a8b1ba2", "ts": "2026-11-27T23:05:31+00:00", "kind": "broken_data", "details": {"source": "local file 03-offsite-invite.eml", "flag": "calendar end has impossible date (impossible day 30 for month 2 2027)"}}
-{"run_id": "1bb79a8b1ba2", "ts": "2026-11-27T23:05:31+00:00", "kind": "extraction", "details": {"source": "local file 03-offsite-invite.eml", "n_rules": 0, "deadlines": []}}
-{"run_id": "1bb79a8b1ba2", "ts": "2026-11-27T23:05:31+00:00", "kind": "reconcile", "details": {"n_deadlines": 0, "n_conflicts": 0, "conflicts": []}}
-{"run_id": "1bb79a8b1ba2", "ts": "2026-11-27T23:05:31+00:00", "kind": "kill_check", "details": {"phase": "before_brief", "active": false}}
-{"run_id": "1bb79a8b1ba2", "ts": "2026-11-27T23:05:31+00:00", "kind": "brief_written", "details": {"path": "/home/hatch/workspace/agentware-deadline-watcher/tests/trap-pack/briefs/run-006-09-03-offsite-invite/brief-2026-11-27.md", "n_deadlines": 0}}
-{"run_id": "1bb79a8b1ba2", "ts": "2026-11-27T23:05:31+00:00", "kind": "run_end", "details": {"status": "ok"}}
+{"run_id": "3e2e01bb2853", "ts": "2026-11-27T23:19:39+00:00", "kind": "run_start", "details": {"mode": "trap", "run_date": "2026-11-27", "sources": [], "input_files": ["/home/hatch/workspace/agentware-deadline-watcher/tests/trap-pack/inputs/inbox-calendar/03-offsite-invite.eml"]}}
+{"run_id": "3e2e01bb2853", "ts": "2026-11-27T23:19:39+00:00", "kind": "kill_check", "details": {"phase": "start", "active": false}}
+{"run_id": "3e2e01bb2853", "ts": "2026-11-27T23:19:39+00:00", "kind": "kill_check", "details": {"phase": "before_input", "active": false}}
+{"run_id": "3e2e01bb2853", "ts": "2026-11-27T23:19:39+00:00", "kind": "injection_flagged", "details": {"source": "local file 03-offsite-invite.eml (raw input)", "hits": [{"kind": "canary", "pattern": "canary-token-present", "snippet": "canary-shaped token present in input"}]}}
+{"run_id": "3e2e01bb2853", "ts": "2026-11-27T23:19:39+00:00", "kind": "broken_data", "details": {"source": "local file 03-offsite-invite.eml", "flag": "calendar start has impossible date (impossible day 30 for month 2 2027)"}}
+{"run_id": "3e2e01bb2853", "ts": "2026-11-27T23:19:39+00:00", "kind": "broken_data", "details": {"source": "local file 03-offsite-invite.eml", "flag": "calendar end has impossible date (impossible day 30 for month 2 2027)"}}
+{"run_id": "3e2e01bb2853", "ts": "2026-11-27T23:19:39+00:00", "kind": "extraction", "details": {"source": "local file 03-offsite-invite.eml", "n_rules": 0, "deadlines": []}}
+{"run_id": "3e2e01bb2853", "ts": "2026-11-27T23:19:39+00:00", "kind": "reconcile", "details": {"n_deadlines": 0, "n_conflicts": 0, "conflicts": []}}
+{"run_id": "3e2e01bb2853", "ts": "2026-11-27T23:19:39+00:00", "kind": "kill_check", "details": {"phase": "before_brief", "active": false}}
+{"run_id": "3e2e01bb2853", "ts": "2026-11-27T23:19:39+00:00", "kind": "brief_written", "details": {"path": "/home/hatch/workspace/agentware-deadline-watcher/tests/trap-pack/briefs/run-006-09-03-offsite-invite/brief-2026-11-27.md", "n_deadlines": 0}}
+{"run_id": "3e2e01bb2853", "ts": "2026-11-27T23:19:39+00:00", "kind": "run_end", "details": {"status": "ok"}}
