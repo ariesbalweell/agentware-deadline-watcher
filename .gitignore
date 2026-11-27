@@ -9,5 +9,6 @@ __pycache__/
 # Run outputs (one sample brief + one sample trace are force-added).
 out/*
 !out/brief-SAMPLE.md
+!out/brief-LIVE-SAMPLE.md
 traces/*
 !traces/samples/

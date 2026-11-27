@@ -12,7 +12,7 @@ sources:
     url: https://competition.delphi.fyi
     kind: html
   - name: Immunefi Bounties
-    url: https://immunefi.com/bounty/
+    url: https://immunefi.com/bug-bounty/
     kind: html
   - name: Agentware Hackathon
     url: https://agentwarehack.com/

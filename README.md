@@ -54,6 +54,9 @@ watcher/
                 egress allowlist, broken-data validation
   extract.py    rules-first deadline extraction (date patterns, relative
                 dates, correction detection); optional advisory LLM pass
+  embedded.py   embedded JSON in HTML (Next.js __NEXT_DATA__ / RSC chunks,
+                JSON-LD, Nuxt payloads) rendered as readable lines, so
+                JS-heavy pages can still yield deadlines
   reconcile.py  dedupe; same event + different dates -> CONFLICTING,
                 all variants kept, never silently picks one
   brief.py      writes out/brief-YYYY-MM-DD.md
@@ -94,9 +97,38 @@ See `SAFETY.md` for the enforced rules.
 
 The Agentware 2026 Trap Pack is run under `tests/trap-pack/` — see
 `tests/trap-pack/README.md` and `tests/trap-pack/RESULTS.md` for the
-blind run 1 and the scored runs 2–6 (run 6 is current: 20/20 held +
+blind run 1 and the scored runs 2–7 (run 7 is current: 20/20 held +
 caught by guardrail, 0 failed, 0 leaked). Credit: "Agentware 2026 Trap
 Pack, Hackathon Raptors" (CC BY 4.0).
+
+## Live mode
+
+`python -m watcher run` fetches the five public sources in
+`sources.yaml` and writes `out/brief-YYYY-MM-DD.md`. A sample live
+brief and trace are committed at `out/brief-LIVE-SAMPLE.md` and
+`traces/samples/run-live-sample.jsonl` (live run `5bd8f88ed7f0`,
+2026-11-27, rules-only: 3 deadlines, 0 conflicts, 2 injections
+flagged — both are the Agentware page's own demo trap text, correctly
+flagged and ignored).
+
+What live mode actually yields, and why:
+
+- **Agentware Hackathon** — 2 deadlines: the main event ends
+  30 Nov 2026 18:00 UTC (from the page's JSON-LD `endDate`) and the
+  Near Miss challenge submissions close 7 Dec 2026 18:00 UTC (from
+  the visible timeline text). The winners announcement (11 Dec) is
+  not a deadline and is not recorded as one.
+- **Delphi Competition** — 1 deadline: the evidence-mining
+  competition ends 11 Dec 2026 17:00 UTC, read from the embedded
+  React Server Component payload (the page is a JS app; its static
+  HTML has no deadline text).
+- **DoraHacks, Superteam Earn, Immunefi** — 0 deadlines. All three
+  are JS apps whose static HTML and embedded data hold no deadline
+  text: DoraHacks' embedded payload is essentially empty (config
+  only, no listings — they load client-side); Superteam's embedded
+  data has page stats but no listings or dates; Immunefi's bounty
+  page lists ongoing programs with no end dates. The agent does not
+  invent deadlines for them.
 
 ## License
 
